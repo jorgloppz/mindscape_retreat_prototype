@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO & Metadata -->
+    <title>Mindscape Retreat | Ibogaine & 5-MeO-DMT Therapy Cozumel, Mexico</title>
+    <meta name="description" content="Leading private wellness center in Cozumel specializing in medically supervised Ibogaine and 5-MeO-DMT therapy. Holistic healing for mind, body, and spirit." />
+    <meta name="keywords" content="Ibogaine therapy Mexico, 5-MeO-DMT Cozumel, recovery center Mexico, holistic healing Cozumel, medical detox Cozumel, Mindscape Retreat" />
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Mindscape Retreat | Wellness Center Retreat" />
+    <meta property="og:description" content="Safe and medically supervised personal transformation in Cozumel, Mexico." />
+    <meta property="og:image" content="7.jpg" />
+
+    <!-- Fonts & Icons -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700&display=swap" rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: "#4f46e5", // Indigo
+                            dark: "#4338ca",
+                        },
+                        accent: {
+                            DEFAULT: "#0d9488", // Teal
+                        },
+                        neutral: {
+                            main: "#111827",
+                            muted: "#4b5563",
+                            light: "#f9fafb",
+                        }
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                        serif: ["Playfair Display", "serif"],
+                    },
+                },
+            },
+        };
+    </script>
+    
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(12px);
+        }
+        .hero-overlay {
+            background: linear-gradient(to right, rgba(17, 24, 39, 0.7), rgba(17, 24, 39, 0.3));
+        }
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .animate-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Garantizar que el video cubra toda el área */
+        #hero-video {
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-neutral-main bg-white antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 z-50 w-full glass-nav border-b border-gray-100" role="navigation">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary text-3xl">spa</span>
+                    <span class="text-xl font-bold tracking-tight text-neutral-main font-serif italic">Mindscape Retreat</span>
+                </div>
+                
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#about" class="text-sm font-semibold hover:text-primary transition-colors">About Us</a>
+                    <a href="#ancestral" class="text-sm font-semibold hover:text-primary transition-colors">Ibogaine & DMT</a>
+                    <a href="#mission" class="text-sm font-semibold hover:text-primary transition-colors">Our Mission</a>
+                    <a href="#contact" class="px-6 py-2.5 bg-primary text-white text-sm font-bold rounded-full hover:bg-primary-dark transition-all">Inquire Now</a>
+                </div>
+
+                <button id="mobile-toggle" class="md:hidden p-2 text-neutral-main" aria-label="Toggle Menu">
+                    <span class="material-symbols-outlined text-3xl">menu</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 p-6 shadow-xl">
+            <div class="flex flex-col gap-5 text-center">
+                <a href="#about" class="font-medium py-2">About Us</a>
+                <a href="#ancestral" class="font-medium py-2">Ibogaine & DMT</a>
+                <a href="#mission" class="font-medium py-2">Our Mission</a>
+                <a href="#contact" class="bg-primary text-white py-3 rounded-xl font-bold">Inquire Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section con Video de Fondo -->
+    <header class="relative w-full h-screen flex items-center overflow-hidden">
+        <!-- Video Background -->
+        <video 
+            id="hero-video" 
+            autoplay 
+            muted 
+            loop 
+            playsinline 
+            poster="1.jpeg" 
+            class="absolute inset-0 z-0">
+            <source src="images/mindscape_v1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <!-- Overlay -->
+        <div class="absolute inset-0 hero-overlay z-10"></div>
+        
+        <!-- Contenido -->
+        <div class="relative z-20 max-w-7xl mx-auto px-6">
+            <div class="max-w-2xl space-y-8">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/20 border border-accent/30 text-accent text-xs font-bold uppercase tracking-widest">
+                    <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+                    <span>Cozumel, Mexico • Private Sanctuary</span>
+                </div>
+                <h1 class="font-serif text-5xl md:text-7xl font-bold text-white leading-[1.1]">
+                    Wellness Center <br/> <span class="italic text-accent">Retreat</span>
+                </h1>
+                <p class="text-white/90 text-lg md:text-xl leading-relaxed font-light">
+                    A human-centered approach to recovery. We combine medical structure, emotional support, and ancestral wisdom for deep transformation.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#contact" class="px-10 py-4 bg-primary text-white font-bold rounded-full shadow-lg hover:scale-105 transition-all text-center">Start Your Journey</a>
+                    <a href="#ancestral" class="px-10 py-4 bg-white/10 backdrop-blur-md text-white border border-white/30 font-bold rounded-full hover:bg-white/20 transition-all text-center">Therapeutic Programs</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Specialized Medicine Section -->
+    <section id="ancestral" class="py-24 bg-neutral-light overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1 relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="images/6.jpeg" alt="[Sesión terapéutica]" class="rounded-[2rem] shadow-2xl h-72 w-full object-cover mt-12" />
+                        <img src="images/10.jpeg" alt="[Entorno de sanación]" class="rounded-[2rem] shadow-2xl h-72 w-full object-cover" />
+                    </div>
+                    <div class="absolute -z-10 -bottom-10 -left-10 w-64 h-64 bg-accent/10 rounded-full blur-3xl"></div>
+                </div>
+                
+                <div class="order-1 lg:order-2 space-y-8">
+                    <span class="text-primary font-bold tracking-[0.2em] uppercase text-xs">Integrative Healing</span>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-neutral-main">Medically Supervised <br/> <span class="text-accent italic">Ibogaine & 5-MeO-DMT</span></h2>
+                    <p class="text-neutral-muted text-lg leading-relaxed">
+                        We are recognized as a leading reference in **Ibogaine therapy** throughout Latin America. Our center specializes in the safe and responsible use of ancestral medicines, providing a bridge between spiritual depth and clinical safety.
+                    </p>
+                    
+                    <div class="grid gap-6">
+                        <div class="flex gap-5 p-6 bg-white rounded-3xl shadow-sm hover:shadow-md transition-shadow">
+                            <span class="material-symbols-outlined text-primary text-3xl">medical_services</span>
+                            <div>
+                                <h4 class="font-bold text-lg">Clinical Safety Protocols</h4>
+                                <p class="text-sm text-neutral-muted">Strict medical oversight ensures every guest's physical and emotional safety throughout the process.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-5 p-6 bg-white rounded-3xl shadow-sm hover:shadow-md transition-shadow">
+                            <span class="material-symbols-outlined text-accent text-3xl">Psychology</span>
+                            <div>
+                                <h4 class="font-bold text-lg">Spiritual Integration</h4>
+                                <p class="text-sm text-neutral-muted">Deep psychological support to help process and integrate the 5-MeO-DMT experience into daily life.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Human Centered Care) -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20 space-y-4">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-neutral-main leading-tight">A Sanctuary for <br/> <span class="text-primary italic">Deep Transformation</span></h2>
+                <p class="text-neutral-muted text-lg">Mindscape is not just a clinic; it is a private sanctuary where guests are treated as individuals on a meaningful journey toward balance.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="group space-y-6">
+                    <div class="overflow-hidden rounded-[2.5rem] shadow-lg">
+                        <img src="images/habitacion_privada.jpeg" alt="[Habitación Privada]" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700" />
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold">Privacy & Respect</h3>
+                    <p class="text-neutral-muted text-sm leading-relaxed">A calm, private, and discreet setting in Cozumel, providing a non-judgmental environment focused purely on healing and growth.</p>
+                </div>
+                
+                <div class="group space-y-6 md:mt-12">
+                    <div class="overflow-hidden rounded-[2.5rem] shadow-lg">
+                        <img src="images/bienestar.jpg" alt="[Instalaciones de Bienestar]" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700" />
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold">Holistic Practices</h3>
+                    <p class="text-neutral-muted text-sm leading-relaxed">Personalized programs including yoga, relaxation therapies, and guided wellness activities to nurture the body and spirit.</p>
+                </div>
+                
+                <div class="group space-y-6">
+                    <div class="overflow-hidden rounded-[2.5rem] shadow-lg">
+                        <img src="images/8.jpeg" alt="[Área Médica]" class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700" />
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold">Medical Supervision</h3>
+                    <p class="text-neutral-muted text-sm leading-relaxed">Multidisciplinary team of medical professionals and licensed psychologists providing continuous 24/7 care and monitoring.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values Section -->
+    <section id="mission" class="py-24 bg-neutral-main text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 opacity-10 pointer-events-none">
+            <span class="material-symbols-outlined text-[30rem] leading-none">spa</span>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-20">
+                <div class="space-y-10">
+                    <div class="space-y-4">
+                        <h2 class="text-4xl font-serif font-bold italic text-accent">Our Mission</h2>
+                        <p class="text-2xl font-light leading-relaxed border-l-4 border-accent pl-8 opacity-90">
+                            "To provide a safe space where people can reset, reconnect with themselves, and move forward with clarity, strength, and purpose."
+                        </p>
+                    </div>
+                    
+                    <div class="pt-6">
+                        <h3 class="text-2xl font-serif font-bold mb-6">Our Vision</h3>
+                        <p class="text-neutral-muted text-lg opacity-70 leading-relaxed">
+                            To become an international reference center for integral Ibogaine treatment, recognized for medical excellence, safety protocols, and a human approach.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white/5 backdrop-blur-sm p-12 rounded-[3rem] border border-white/10">
+                    <h3 class="text-2xl font-serif font-bold mb-8">Guided by Core Values</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-8 gap-x-12">
+                        <div>
+                            <h5 class="text-accent font-bold text-xs uppercase tracking-widest mb-2">Safety</h5>
+                            <p class="text-xs opacity-60">Strict clinical protocols for patient health.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-accent font-bold text-xs uppercase tracking-widest mb-2">Empathy</h5>
+                            <p class="text-xs opacity-60">Understanding and respect in every human process.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-accent font-bold text-xs uppercase tracking-widest mb-2">Confidentiality</h5>
+                            <p class="text-xs opacity-60">Safeguarding the privacy of our guests at all times.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-accent font-bold text-xs uppercase tracking-widest mb-2">Innovation</h5>
+                            <p class="text-xs opacity-60">Modern, effective, and safe therapeutic approaches.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="bg-indigo-50 rounded-[4rem] p-12 md:p-24 text-center space-y-10 shadow-inner">
+                <span class="material-symbols-outlined text-primary text-6xl">mail</span>
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-neutral-main">A Healthier, Balanced <br/> <span class="text-primary italic">Life Awaits</span></h2>
+                <p class="text-neutral-muted text-lg max-w-xl mx-auto">
+                    Your journey to mental clarity and emotional strength starts with a confidential conversation. Let us help you plan your transformation.
+                </p>
+                
+                <form class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                    <input type="text" placeholder="Full Name" class="w-full bg-white border-0 rounded-2xl p-4 shadow-sm focus:ring-2 focus:ring-primary" required />
+                    <input type="email" placeholder="Email Address" class="w-full bg-white border-0 rounded-2xl p-4 shadow-sm focus:ring-2 focus:ring-primary" required />
+                    <textarea rows="4" placeholder="How can we help you?" class="md:col-span-2 w-full bg-white border-0 rounded-2xl p-4 shadow-sm focus:ring-2 focus:ring-primary" required></textarea>
+                    <button class="md:col-span-2 bg-primary text-white py-5 rounded-2xl font-bold text-lg hover:shadow-2xl hover:bg-primary-dark transition-all">Send Private Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-neutral-main text-white/50 text-sm border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-4xl">spa</span>
+                <span class="text-white font-serif font-bold italic text-2xl">Mindscape Retreat</span>
+            </div>
+            
+            <div class="text-center md:text-right space-y-2">
+                <p class="text-white">Cozumel, Quintana Roo - Mexico</p>
+                <p>&copy; <span id="year"></span> Mindscape Retreat. All rights reserved.</p>
+                <div class="flex justify-center md:justify-end gap-6 pt-4 text-[10px] uppercase tracking-widest">
+                    <a href="#" class="hover:text-accent">Confidentiality Policy</a>
+                    <a href="#" class="hover:text-accent">Terms of Care</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalOrganization",
+      "name": "Mindscape Retreat",
+      "url": "https://mindscaperetreat.com",
+      "description": "Private recovery center in Cozumel specialized in medically supervised Ibogaine and 5-MeO-DMT therapy.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cozumel",
+        "addressRegion": "Quintana Roo",
+        "addressCountry": "MX"
+      }
+    }
+    </script>
+
+    <script>
+        // Set year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu
+        const menuBtn = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('animate-on-scroll');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
